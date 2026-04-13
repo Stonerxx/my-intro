@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>孙铭坤 | 软件工程 · 大二</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .card {
+            max-width: 800px;
+            width: 100%;
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .header {
+            background: #0a2540;
+            color: white;
+            padding: 2rem 2rem 1.5rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.25rem;
+            font-weight: 600;
+        }
+
+        .header .sub {
+            font-size: 1rem;
+            opacity: 0.85;
+            margin-top: 0.5rem;
+        }
+
+        .content {
+            padding: 2rem;
+        }
+
+        .section {
+            margin-bottom: 1.8rem;
+        }
+
+        .section h2 {
+            font-size: 1.4rem;
+            color: #0a2540;
+            border-left: 5px solid #0077b6;
+            padding-left: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
+
+        .skill-tag {
+            background: #eef2f5;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            color: #0a2540;
+            font-weight: 500;
+        }
+
+        .project-item {
+            margin-bottom: 1.2rem;
+        }
+
+        .project-title {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: #0a2540;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .project-tech {
+            font-size: 0.8rem;
+            font-weight: normal;
+            color: #5f6c7a;
+        }
+
+        .project-desc {
+            font-size: 0.9rem;
+            color: #2c3e44;
+            margin-top: 0.3rem;
+            line-height: 1.4;
+        }
+
+        .contact {
+            background: #f8fafc;
+            padding: 1rem;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+        }
+
+        .contact a {
+            text-decoration: none;
+            color: #0077b6;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .contact a:hover {
+            color: #0a2540;
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.75rem;
+            color: #7f8c8d;
+            border-top: 1px solid #e2e8f0;
+            background: white;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem;
+            }
+            .content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <div class="header">
+        <h1>孙铭坤</h1>
+        <div class="sub">软件工程 · 大二 | 热爱编程 & 动手实践</div>
+    </div>
+    <div class="content">
+        <!-- 技能 -->
+        <div class="section">
+            <h2>🔧 技术栈</h2>
+            <div class="skills">
+                <span class="skill-tag">C / C++</span>
+                <span class="skill-tag">数据结构与算法</span>
+                <span class="skill-tag">VS2022</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">Python (基础)</span>
+                <span class="skill-tag">命令行调试</span>
+            </div>
+        </div>
+
+        <!-- 项目经历（与简历一致） -->
+        <div class="section">
+            <h2>📁 主要项目</h2>
+            <div class="project-item">
+                <div class="project-title">
+                    汉诺塔可视化演示系统
+                    <span class="project-tech">C/C++ · 个人</span>
+                </div>
+                <div class="project-desc">
+                    实现菜单驱动的递归演示/人工游戏，基于控制台图形库绘制圆柱圆盘动画（上移→平移→下移），统一递归函数处理多模式，代码模块化复用，0 error 0 warning。
+                </div>
+            </div>
+            <div class="project-item">
+                <div class="project-title">
+                    数织游戏 (Nonogram)
+                    <span class="project-tech">C/C++ · 个人</span>
+                </div>
+                <div class="project-desc">
+                    命令行数织游戏，支持逐格填充、自动校验胜利；设计友好交互界面，使用二维数组管理棋盘，提供重置/提示功能。
+                </div>
+            </div>
+            <div class="project-item">
+                <div class="project-title">
+                    文明VI游戏原型
+                    <span class="project-tech">C++ · 3人小组 (单位逻辑控制与管理模块)</span>
+                </div>
+                <div class="project-desc">
+                    实现各种核心单位实现逻辑与交互、与科技树市政数解锁相联动（观察者模式）；使用Git进行团队协作，编写单元测试及文档。
+                </div>
+            </div>
+        </div>
+
+        <!-- 自我评价 + 主动学习 -->
+        <div class="section">
+            <h2>📌 关于我</h2>
+            <div class="project-desc" style="margin-bottom: 0.5rem;">
+                ▪ 大一每周自学C++编程 10h+，习惯整理实验报告和技术笔记<br>
+                ▪ 已过 CET-6，能阅读英文技术文档及 cppreference<br>
+                ▪ 编码规范严谨，追求 clean code & 模块化设计<br>
+                ▪ 正在学习 Git 工作流，LeetCode 刷题 ~30 题（持续更新）
+            </div>
+        </div>
+
+        <!-- 联系与 GitHub -->
+        <div class="contact">
+            <a href="mailto:2451883@tongji.edu.cn">📧 2451883@tongji.edu.cn</a>
+            <a href="https://github.com/Stonerxx" target="_blank">🐙 GitHub / Stonerxx</a>
+            <span>📱18695881778</span>
+        </div>
+    </div>
+    <div class="footer">
+        👨‍💻 正在寻找 2026 暑期实习 · 随时可到岗
+    </div>
+</div>
+</body>
+</html>
